@@ -1,0 +1,20 @@
+{
+  "name": "sftpserver",
+  "package": "sftpserver",
+  "version": "1.0.0",
+  "title": "مكتبة sftpserver — مكتبة sftpserver للغة APL للغة APL",
+  "description": "مكتبة sftpserver للغة APL. كلمات عربية للغة APL تلف حزمة sftpserver.",
+  "entry": "sftpserver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sftpserver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sftpserver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sftpserver"
+}
