@@ -3,7 +3,7 @@
  "package": "sftpserver",
  "version": "1.0.0",
  "title": "مكتبة sftpserver للغة APL",
- "description": "مكتبة sftpserver للغة APL. كلمات عربية للغة APL تلف حزمة sftpserver.",
+ "description": "تشغيل خادم SFTP بسيط بأسماء عربية: الجلسات والملفات.",
  "entry": "sftpserver_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
